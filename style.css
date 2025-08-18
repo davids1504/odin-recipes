@@ -1,0 +1,51 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: beige;
+  font-size: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  background-color: green;
+  border: 3px solid black;
+  text-align: center;
+  margin: 16px;
+  padding: 10px;
+  color: wheat;
+  font-size: 60px;
+}
+
+div {
+  margin-left: 16px;
+  margin-bottom: 1em;
+}
+
+.recipe {
+  display: inline-block;
+  background-color: green;
+  padding: 12px;
+  color: wheat;
+  margin-left: 15px;
+}
+
+a:link {
+  color: wheat;
+}
+
+a:visited {
+  color: wheat;
+}
+
+a:hover {
+  color: gold;
+}
